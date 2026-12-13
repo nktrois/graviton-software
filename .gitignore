@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+*.ser
+*.fits
+captures/
+
+# Données Hubble téléchargées et sorties des scripts de l'article
+donnees_hubble/
+article/sorties/
+
+# Construction de Graviton.exe
+build/
+dist/

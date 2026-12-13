@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "Si vous utilisez Graviton dans un travail publié, merci de le citer comme ci-dessous. / If you use Graviton in published work, please cite it as below."
+title: "Graviton : station d'astrophotographie planétaire et ciel profond"
+abstract: >-
+  Desktop application that drives the Graviton motorized focuser, the Graviton EQ5 mount and a ZWO
+  camera: live preview, SER and FITS captures, and contrast autofocus, used on the real telescope
+  on the bench and in daylight. Other tools are included but hidden in this public version.
+type: software
+authors:
+  - given-names: Hugo
+    family-names: Lefer
+    affiliation: "Independent Researcher"
+    orcid: "https://orcid.org/0009-0005-0912-6739"
+version: "0.9.0"
+license: PolyForm-Noncommercial-1.0.0
+repository-code: "https://github.com/nktrois/graviton-software"
+keywords:
+  - astrophotography
+  - planetary imaging
+  - lucky imaging
+  - autofocus
+  - telescope mount
