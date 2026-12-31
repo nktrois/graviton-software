@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+*.ser
+*.fits
+captures/
+
+# Construction de Graviton.exe
+build/
+dist/
